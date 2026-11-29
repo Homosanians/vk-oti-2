@@ -1,7 +1,9 @@
 # Практическая №2, вариант 3: RAG + векторная БД
 
 Сервис, который отвечает на вопросы сотрудников по содержимому внутренних регламентов (PDF, DOCX).
-Схема: [architecture.drawio](architecture.drawio) ([PNG](architecture.drawio.png)).
+Отчёт: [отчет.md](отчет.md). Исходник схемы: [architecture.drawio](architecture.drawio).
+
+![Архитектура](architecture.drawio.png)
 
 ## Запуск
 
